@@ -1,0 +1,66 @@
+.hovereffect:hover{
+
+    background-color: rgb(127, 156, 93);
+
+}
+
+
+   .col img {
+    width: 100%;             /* vult de kolombreedte */
+    height: 280px;           /* vaste hoogte voor alle afbeeldingen */
+    object-fit: cover;       /* snijdt bij om de box volledig te vullen */
+    border: solid 2px rgb(192, 192, 192); /* zwarte rand van 2px */
+
+}
+
+
+   .col img:hover {
+    width: 100%;             /* vult de kolombreedte */
+    height: 280px;           /* vaste hoogte voor alle afbeeldingen */
+    object-fit: cover;       /* snijdt bij om de box volledig te vullen */
+    border: solid 2px rgb(128, 128, 128); /* zwarte rand van 2px */
+filter: opacity(93%);
+}
+
+  .navbar .nav-item .nav-link {
+    padding: 0.5rem 1rem;
+    background-color: rgb(8, 79, 212);
+    margin: 5px;
+  
+
+}
+
+
+/* Desktop: navbar fixed */
+@media (min-width: 576px) {
+
+  .navbar-desktop-fixed {
+   position: static;
+    top: 0;
+   
+    z-index: 1030; /* boven content */
+
+
+
+  }
+}
+
+/* Mobiel: navbar normaal scrollen Mobiele Versie */
+@media (max-width: 576px) {
+  .navbar-desktop-fixed {
+    position: sticky-top;
+  
+  }
+
+   .navbar .nav-item .nav-link {
+    padding: 0.5rem 1rem;
+    background-color: rgb(67, 100, 206);
+    margin: 10px;
+  
+
+}
+
+}
+
+
+
